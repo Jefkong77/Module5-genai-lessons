@@ -1,0 +1,24 @@
+# secrets
+.env
+*.pem
+
+# Python environment & caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# local data / indexes / databases
+*.db
+*.sqlite*
+faiss_*/
+chroma*/
+data/
+
+# Java / Spring AI build output
+target/
+
+# OS / editor
+.DS_Store
+Zone.Identifier
