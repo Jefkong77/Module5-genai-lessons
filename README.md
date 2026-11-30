@@ -4,9 +4,9 @@ From a single LangGraph chat turn to a research-routed, multi-agent blog writer,
 
 Coursework from **Module 5** of NTU PACE's *SCTP Advanced Professional Certificate in AI Engineering* (Cohort 1F, Nov 2026). Portfolio: **[jefkong77.github.io](https://jefkong77.github.io)**
 
-![Module 5 · GenAI Deployment infographic](docs/module5-infographic.png)
+![Module 5 · GenAI Deployment infographic](module5-infographic.png)
 
-> The infographic is also available as a scalable [SVG](docs/module5-infographic.svg).
+> The infographic is also available as a scalable [SVG](module5-infographic.svg).
 
 ---
 
