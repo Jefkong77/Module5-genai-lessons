@@ -16,6 +16,8 @@ faiss_*/
 chroma*/
 data/
 
+*.db*
+
 # Java / Spring AI build output
 target/
 
